@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "klonk",
+  "version": "1.0.0",
+  "name": "Klonk Client",
+  "environment": "client",
+  "entrypoints": { "client": ["com.klonk.fabric.KlonkFabric"] },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
